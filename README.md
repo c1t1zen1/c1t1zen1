@@ -8,6 +8,8 @@
 
 I build full-stack tools that put AI, live data, and creative technology into people's hands. Based in Los Angeles.
 
+> Currently building: smarter AI automation pipelines, real-time data tools, and creative media apps that ship.
+
 ---
 
 ## What I'm Building
