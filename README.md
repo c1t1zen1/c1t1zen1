@@ -1,5 +1,7 @@
 <div align="center">
 
+![Profile Views](https://komarev.com/ghpvc/?username=c1t1zen1&color=00d4ff&style=flat-square&label=Profile+Views)
+
 ![c1t1zen banner](https://img.shields.io/badge/c1t1zen-Building%20at%20the%20intersection%20of%20AI%2C%20creative%20media%2C%20and%20data-0d1117?style=for-the-badge&labelColor=0d1117&color=00d4ff)
 
 </div>
