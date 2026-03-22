@@ -42,6 +42,17 @@ I build full-stack tools that put AI, live data, and creative technology into pe
 
 ---
 
+## GitHub Stats
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=c1t1zen1&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=00d4ff&icon_color=00d4ff&text_color=ffffff)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=c1t1zen1&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=00d4ff&text_color=ffffff)
+
+</div>
+
+---
+
 ## Connect
 
 [![Website](https://img.shields.io/badge/c1t1zen.com-000000?style=flat-square&logo=googlechrome&logoColor=white)](https://c1t1zen.com)
