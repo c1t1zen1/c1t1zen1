@@ -1,0 +1,38 @@
+name: Update profile
+
+on:
+  schedule:
+    - cron: "41 13 * * *"   # daily, 13:41 UTC (early morning in LA)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/scripts/update_profile.py", ".github/workflows/update-profile.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Regenerate stats card and activity
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python .github/scripts/update_profile.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Commit if anything changed
+        run: |
+          if git diff --quiet; then
+            echo "No changes." >> "$GITHUB_STEP_SUMMARY"; exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "chore: refresh profile stats and activity [skip ci]"
+          git push
