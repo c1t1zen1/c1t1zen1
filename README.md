@@ -69,20 +69,20 @@ flowchart LR
 <!-- ACTIVITY:START -->
 **🏷️ Latest releases**
 
+- [github-feature-lab v1.1.0](https://github.com/c1t1zen1/github-feature-lab/releases/tag/v1.1.0) · 2026-11-28
 - [github-feature-lab v1.0.0](https://github.com/c1t1zen1/github-feature-lab/releases/tag/v1.0.0) · 2026-11-28
 - [Michi-Neko-The-Cat-Philosophers-Path v0.1.0-alpha](https://github.com/c1t1zen1/Michi-Neko-The-Cat-Philosophers-Path/releases/tag/v0.1.0-alpha) · 2026-11-28
 - [RDP_Launcher macos-v1.1.0](https://github.com/c1t1zen1/RDP_Launcher/releases/tag/macos-v1.1.0) · 2026-11-17
 - [RDP_Launcher macos-v1.0.0](https://github.com/c1t1zen1/RDP_Launcher/releases/tag/macos-v1.0.0) · 2026-11-06
-- [RDP_Launcher v1.1.0](https://github.com/c1t1zen1/RDP_Launcher/releases/tag/v1.1.0) · 2026-07-06
 
 **🔀 Recently merged pull requests**
 
-- [Security: Dependabot, dependency review, SBOM export](https://github.com/c1t1zen1/github-feature-lab/pull/24) in `github-feature-lab` · 2026-11-28
-- [Markdown showcase: alerts, Mermaid, math, GeoJSON, STL, footnotes](https://github.com/c1t1zen1/github-feature-lab/pull/23) in `github-feature-lab` · 2026-11-28
-- [Track binary assets with Git LFS](https://github.com/c1t1zen1/github-feature-lab/pull/22) in `github-feature-lab` · 2026-11-28
-- [Build the container on tag push (GITHUB_TOKEN events don't chain workflows)](https://github.com/c1t1zen1/github-feature-lab/pull/21) in `github-feature-lab` · 2026-11-28
-- [Publish the lab site as a container image to GHCR on every release](https://github.com/c1t1zen1/github-feature-lab/pull/20) in `github-feature-lab` · 2026-11-28
-- [Release automation: tag → release with generated notes and assets](https://github.com/c1t1zen1/github-feature-lab/pull/19) in `github-feature-lab` · 2026-11-28
+- [hw2: keep the redact() starter warning-free](https://github.com/c1t1zen1/RUSTUP/pull/7) in `RUSTUP` · 2026-11-28
+- [panel.js: drop a no-op replace in the waveform path](https://github.com/c1t1zen1/MPC-Sample-Secrets/pull/7) in `MPC-Sample-Secrets` · 2026-11-28
+- [hw2: keep the redact() starter from printing the secret](https://github.com/c1t1zen1/RUSTUP/pull/6) in `RUSTUP` · 2026-11-28
+- [Harden cadJS dev server (no dotfiles) and bridge builder lookup](https://github.com/c1t1zen1/Michi-Neko-The-Cat-Philosophers-Path/pull/75) in `Michi-Neko-The-Cat-Philosophers-Path` · 2026-11-28
+- [Pin the reusable site-check workflow to a commit SHA](https://github.com/c1t1zen1/github-feature-lab/pull/38) in `github-feature-lab` · 2026-11-28
+- [Site check: pass the Pages base path](https://github.com/c1t1zen1/github-feature-lab/pull/37) in `github-feature-lab` · 2026-11-28
 <!-- ACTIVITY:END -->
 
 ## 🧰 Tech I reach for
