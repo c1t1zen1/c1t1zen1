@@ -6,7 +6,7 @@
 @media (prefers-color-scheme: dark){.bg{fill:#0d1117;stroke:#30363d}.num{fill:#4493f8}.lab,.foot{fill:#9198a1}}
 </style>
 <rect class="bg" x="0.5" y="0.5" width="719" height="149" rx="12"/>
-<text class="num" x="30" y="70">13</text>
+<text class="num" x="30" y="70">14</text>
 <text class="lab" x="30" y="94">Public projects</text>
 <text class="num" x="202" y="70">36</text>
 <text class="lab" x="202" y="94">Stars earned</text>
@@ -14,6 +14,6 @@
 <text class="lab" x="374" y="94">Merged PRs</text>
 <text class="num" x="546" y="70">18</text>
 <text class="lab" x="546" y="94">Releases</text>
-<text class="foot" x="30" y="128">Top languages: HTML (3) · Python (3) · JavaScript (2) · Rust (2) · C (1)</text>
-<text class="foot" x="690" y="128" text-anchor="end">updated 2026-12-08 by GitHub Actions</text>
+<text class="foot" x="30" y="128">Top languages: HTML (4) · Python (3) · JavaScript (2) · Rust (2) · C (1)</text>
+<text class="foot" x="690" y="128" text-anchor="end">updated 2026-12-09 by GitHub Actions</text>
 </svg>
