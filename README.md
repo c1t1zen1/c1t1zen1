@@ -77,12 +77,12 @@ flowchart LR
 
 **🔀 Recently merged pull requests**
 
+- [Retire 2026 midterm coverage and fix engine-to-Pages deploys](https://github.com/c1t1zen1/USAI_Politics/pull/1) in `USAI_Politics` · 2026-12-09
 - [z-final: Fable review 2026-12-05](https://github.com/c1t1zen1/Michi-Neko-The-Cat-Philosophers-Path/pull/76) in `Michi-Neko-The-Cat-Philosophers-Path` · 2026-12-05
 - [h2-readme: README and docs rewrite](https://github.com/c1t1zen1/Michi-Neko-The-Cat-Philosophers-Path/pull/58) in `Michi-Neko-The-Cat-Philosophers-Path` · 2026-12-05
 - [b1-build-budget: close R66](https://github.com/c1t1zen1/Michi-Neko-The-Cat-Philosophers-Path/pull/57) in `Michi-Neko-The-Cat-Philosophers-Path` · 2026-12-05
 - [hw2: keep the redact() starter warning-free](https://github.com/c1t1zen1/RUSTUP/pull/7) in `RUSTUP` · 2026-11-28
 - [panel.js: drop a no-op replace in the waveform path](https://github.com/c1t1zen1/MPC-Sample-Secrets/pull/7) in `MPC-Sample-Secrets` · 2026-11-28
-- [hw2: keep the redact() starter from printing the secret](https://github.com/c1t1zen1/RUSTUP/pull/6) in `RUSTUP` · 2026-11-28
 <!-- ACTIVITY:END -->
 
 ## 🧰 Tech I reach for
