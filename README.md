@@ -77,12 +77,12 @@ flowchart LR
 
 **🔀 Recently merged pull requests**
 
+- [Publish only the static GitHub Pages preview](https://github.com/c1t1zen1/USAI_Politics/pull/3) in `USAI_Politics` · 2026-12-13
 - [Simplify the README benchmark summary](https://github.com/c1t1zen1/answer-concisely/pull/2) in `answer-concisely` · 2026-12-11
 - [Add root SKILL.md for SkillsMarket](https://github.com/c1t1zen1/answer-concisely/pull/1) in `answer-concisely` · 2026-12-11
 - [Clipboard sync fixes and new app icon](https://github.com/c1t1zen1/RDP_Launcher/pull/5) in `RDP_Launcher` · 2026-12-11
 - [Point GitHub visitors to live USAIPolitics](https://github.com/c1t1zen1/USAI_Politics/pull/2) in `USAI_Politics` · 2026-12-11
 - [Retire 2026 midterm coverage and fix engine-to-Pages deploys](https://github.com/c1t1zen1/USAI_Politics/pull/1) in `USAI_Politics` · 2026-12-09
-- [z-final: Fable review 2026-12-05](https://github.com/c1t1zen1/Michi-Neko-The-Cat-Philosophers-Path/pull/76) in `Michi-Neko-The-Cat-Philosophers-Path` · 2026-12-05
 <!-- ACTIVITY:END -->
 
 ## 🧰 Tech I reach for
