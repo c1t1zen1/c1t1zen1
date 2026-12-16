@@ -69,11 +69,11 @@ flowchart LR
 <!-- ACTIVITY:START -->
 **🏷️ Latest releases**
 
+- [RDP_Launcher macos-v1.2.0](https://github.com/c1t1zen1/RDP_Launcher/releases/tag/macos-v1.2.0) · 2026-12-16
 - [github-feature-lab v1.1.0](https://github.com/c1t1zen1/github-feature-lab/releases/tag/v1.1.0) · 2026-11-28
 - [github-feature-lab v1.0.0](https://github.com/c1t1zen1/github-feature-lab/releases/tag/v1.0.0) · 2026-11-28
 - [Michi-Neko-The-Cat-Philosophers-Path v0.1.0-alpha](https://github.com/c1t1zen1/Michi-Neko-The-Cat-Philosophers-Path/releases/tag/v0.1.0-alpha) · 2026-11-28
 - [RDP_Launcher macos-v1.1.0](https://github.com/c1t1zen1/RDP_Launcher/releases/tag/macos-v1.1.0) · 2026-11-17
-- [RDP_Launcher macos-v1.0.0](https://github.com/c1t1zen1/RDP_Launcher/releases/tag/macos-v1.0.0) · 2026-11-06
 
 **🔀 Recently merged pull requests**
 
