@@ -77,12 +77,12 @@ flowchart LR
 
 **🔀 Recently merged pull requests**
 
+- [Deploy site to cPanel (usaipolitics.com) on every merge](https://github.com/c1t1zen1/USAI_Politics/pull/4) in `USAI_Politics` · 2026-12-18
 - [Publish only the static GitHub Pages preview](https://github.com/c1t1zen1/USAI_Politics/pull/3) in `USAI_Politics` · 2026-12-13
 - [Simplify the README benchmark summary](https://github.com/c1t1zen1/answer-concisely/pull/2) in `answer-concisely` · 2026-12-11
 - [Add root SKILL.md for SkillsMarket](https://github.com/c1t1zen1/answer-concisely/pull/1) in `answer-concisely` · 2026-12-11
 - [Clipboard sync fixes and new app icon](https://github.com/c1t1zen1/RDP_Launcher/pull/5) in `RDP_Launcher` · 2026-12-11
 - [Point GitHub visitors to live USAIPolitics](https://github.com/c1t1zen1/USAI_Politics/pull/2) in `USAI_Politics` · 2026-12-11
-- [Retire 2026 midterm coverage and fix engine-to-Pages deploys](https://github.com/c1t1zen1/USAI_Politics/pull/1) in `USAI_Politics` · 2026-12-09
 <!-- ACTIVITY:END -->
 
 ## 🧰 Tech I reach for
