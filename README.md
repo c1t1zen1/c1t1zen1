@@ -77,12 +77,12 @@ flowchart LR
 
 **🔀 Recently merged pull requests**
 
+- [Retry the cPanel FTPS upload when the connection times out](https://github.com/c1t1zen1/USAI_Politics/pull/5) in `USAI_Politics` · 2026-12-27
 - [Add promos: November 2026 Reel/Short and the TTS tools](https://github.com/c1t1zen1/MPC-Sample-Secrets/pull/8) in `MPC-Sample-Secrets` · 2026-12-23
 - [Add SRI integrity to the highlight.js CDN script](https://github.com/c1t1zen1/RUSTUP/pull/8) in `RUSTUP` · 2026-12-23
 - [Deploy site to cPanel (usaipolitics.com) on every merge](https://github.com/c1t1zen1/USAI_Politics/pull/4) in `USAI_Politics` · 2026-12-18
 - [Publish only the static GitHub Pages preview](https://github.com/c1t1zen1/USAI_Politics/pull/3) in `USAI_Politics` · 2026-12-13
 - [Simplify the README benchmark summary](https://github.com/c1t1zen1/answer-concisely/pull/2) in `answer-concisely` · 2026-12-11
-- [Add root SKILL.md for SkillsMarket](https://github.com/c1t1zen1/answer-concisely/pull/1) in `answer-concisely` · 2026-12-11
 <!-- ACTIVITY:END -->
 
 ## 🧰 Tech I reach for
