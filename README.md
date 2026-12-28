@@ -10,7 +10,7 @@
 [![LinkedIn](https://img.shields.io/badge/in/c1t1zen-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/c1t1zen)
 ![Profile views](https://komarev.com/ghpvc/?username=c1t1zen1&color=0969da&style=flat-square&label=profile+views)
 
-<img src="assets/stats.svg" alt="GitHub stats: public projects, stars, merged PRs, releases and top languages, regenerated daily by GitHub Actions" width="720">
+<img src="https://raw.githubusercontent.com/c1t1zen1/c1t1zen1/main/assets/stats.svg" alt="GitHub stats: public projects, stars, merged PRs, releases and top languages, regenerated daily by GitHub Actions" width="480">
 
 </div>
 
