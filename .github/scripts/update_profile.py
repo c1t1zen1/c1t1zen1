@@ -10,6 +10,7 @@ from __future__ import annotations
 import json
 import os
 import re
+import textwrap
 import urllib.request
 from datetime import datetime, timezone
 from html import escape
@@ -66,27 +67,38 @@ def collect() -> dict:
 
 
 def stats_svg(d: dict) -> str:
+    """2x2 card. Phones shrink it to about 75%, so keep text at 15px or larger."""
     tiles = [("Public projects", d["repos"]), ("Stars earned", d["stars"]),
              ("Merged PRs", d["merged_prs"]), ("Releases", d["release_count"])]
-    w, h = 720, 150
-    parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="GitHub stats for {USER}">',
-             "<style>",
-             ".bg{fill:#ffffff;stroke:#d1d9e0}.num{fill:#0969da;font:700 30px -apple-system,Segoe UI,Helvetica,Arial,sans-serif}",
-             ".lab{fill:#59636e;font:500 12px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:.04em;text-transform:uppercase}",
-             ".foot{fill:#59636e;font:400 11px -apple-system,Segoe UI,Helvetica,Arial,sans-serif}",
-             "@media (prefers-color-scheme: dark){.bg{fill:#0d1117;stroke:#30363d}.num{fill:#4493f8}.lab,.foot{fill:#9198a1}}",
-             "</style>",
-             f'<rect class="bg" x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="12"/>']
+    w, pad = 480, 28
+    body = []
     for i, (label, value) in enumerate(tiles):
-        x = 30 + i * 172
-        parts.append(f'<text class="num" x="{x}" y="70">{value:,}</text>')
-        parts.append(f'<text class="lab" x="{x}" y="94">{escape(label)}</text>')
-    langs = " · ".join(f"{escape(name)} ({n})" for name, n in d["top_langs"])
+        x, y = pad + (i % 2) * 224, 60 + (i // 2) * 82
+        body.append(f'<text class="num" x="{x}" y="{y}">{value:,}</text>')
+        body.append(f'<text class="lab" x="{x}" y="{y + 25}">{escape(label)}</text>')
+    y = 167
+    # Non-breaking spaces keep each "Name (n)" together when the list wraps.
+    langs = " · ".join(f"{name} ({n})".replace(" ", "\u00a0") for name, n in d["top_langs"])
+    if langs:
+        y += 38
+        body.append(f'<text class="lab" x="{pad}" y="{y}">Top languages</text>')
+        for line in textwrap.wrap(langs, 48, break_on_hyphens=False):
+            y += 23
+            body.append(f'<text class="foot" x="{pad}" y="{y}">{escape(line.strip(" ·"))}</text>')
+    y += 34
     stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    parts.append(f'<text class="foot" x="30" y="128">Top languages: {langs}</text>')
-    parts.append(f'<text class="foot" x="{w-30}" y="128" text-anchor="end">updated {stamp} by GitHub Actions</text>')
-    parts.append("</svg>")
-    return "\n".join(parts) + "\n"
+    body.append(f'<text class="foot" x="{pad}" y="{y}">Updated {stamp} by GitHub Actions</text>')
+    h = y + 24
+    font = "-apple-system,Segoe UI,Helvetica,Arial,sans-serif"
+    head = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="GitHub stats for {USER}">',
+            "<style>",
+            f".bg{{fill:#ffffff;stroke:#d1d9e0}}.num{{fill:#0969da;font:700 40px {font}}}",
+            f".lab{{fill:#59636e;font:500 15px {font};letter-spacing:.04em;text-transform:uppercase}}",
+            f".foot{{fill:#59636e;font:400 15px {font}}}",
+            "@media (prefers-color-scheme: dark){.bg{fill:#0d1117;stroke:#30363d}.num{fill:#4493f8}.lab,.foot{fill:#9198a1}}",
+            "</style>",
+            f'<rect class="bg" x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="12"/>']
+    return "\n".join(head + body + ["</svg>"]) + "\n"
 
 
 def md(text: str) -> str:
